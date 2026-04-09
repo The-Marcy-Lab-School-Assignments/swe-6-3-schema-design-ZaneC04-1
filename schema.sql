@@ -1,7 +1,7 @@
 -- schema.sql
 -- Schema Design Assignment
 --
--- Scenario chosen: Fitness Tracker 
+-- Scenario chosen: E. Fitness Tracker 
 --
 -- Instructions:
 --   1. Write \c to connect to your database.
